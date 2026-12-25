@@ -48,4 +48,4 @@ end
 
 
 
-gem "faraday", "~> 2.16"
+gem "faraday", "~> 2.17"
